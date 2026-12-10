@@ -1,0 +1,6 @@
+1. Instala Node.js y Claude Code o Codex CLI; inicia sesion desde el CLI oficial.
+2. Claude: ejecuta Conectar-Claude.bat (con respaldo). Alternativa manual: combina Claude-settings-fragment.json con %USERPROFILE%\.claude\settings.json. Conserva tus hooks y tu statusLine anterior si la necesitas. Reinicia Claude.
+3. Codex: ejecuta Conectar-Codex.bat (con respaldo). Alternativa manual: combina Codex-hooks-fragment.json con %USERPROFILE%\.codex\hooks.json (o CODEX_HOME). Revisa los hooks en /hooks y reinicia Codex. No dupliques entradas.
+4. Codex: ejecuta Consultar-Codex.bat para consultar la cuenta y sesiones almacenadas. Repite para actualizar. No inicia tareas ni gasta creditos de reinicio.
+5. Otro agente: escribe un JSON de metadatos en la carpeta agent-inbox (ver ejemplo). No incluyas secretos. Se admiten nombres personalizados.
+6. Desconexion: elimina las entradas de Nucleus de los hooks/statusLine de tu proveedor y borra los JSON correspondientes de agent-inbox.

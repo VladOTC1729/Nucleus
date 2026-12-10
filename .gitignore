@@ -1,0 +1,31 @@
+# Dependencias y compilaciones
+node_modules/
+dist/
+out/
+coverage/
+*.exe
+*.msi
+*.blockmap
+*.log
+# Datos locales y copias de seguridad
+_backup_nucleus*/
+agent-inbox/
+userData/
+userdata/
+profiles/
+.env
+.env.*
+!.env.example
+client_secret*.json
+credentials*.json
+tokens*.json
+token.json
+*.pem
+*.key
+*.pfx
+*.p12
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
