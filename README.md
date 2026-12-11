@@ -30,6 +30,10 @@ npm.cmd start
 
 Cierra Nucleus. Ejecuta `Construir-Instalador.bat` o `npm.cmd run build:win` después de instalar las dependencias. El resultado se genera en `dist/`. El instalador todavía no está firmado digitalmente. No desactives las protecciones del sistema para ejecutarlo.
 
+## Arquitectura y desarrollo
+
+Consulta [la estructura del código y las convenciones de estilo](docs/ARQUITECTURA.md) para localizar cada módulo.
+
 ## Pruebas
 
 ```cmd
